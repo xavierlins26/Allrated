@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AllRated - Avaliações de Filmes, Séries, Livros e Lugares</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <img src="../img/AllRated_Logo.png" alt="AllRated">
+                    <span class="logo-text">AllRated</span>
+                </div>
+
+                <!-- Links -->
+                <nav class="nav">
+                    <a href="#" class="nav-link">
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                            <polyline points="17 6 23 6 23 12"></polyline>
+                        </svg>
+                        Popular
+                    </a>
+                    <a href="#" class="nav-link">
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                            </polygon>
+                        </svg>
+                        Mais Avaliados
+                    </a>
+
+                    <a href="series.html" class="nav-link">Séries</a>
+                    <a href="jogos.html" class="nav-link">Jogos</a>
+                    <a href="#" class="nav-link">Livros</a>
+                    <a href="lugares.html" class="nav-link">Lugares</a>
+                </nav>
+
+                <!-- Pesquisa -->
+                <div class="search-container">
+                    <div class="search-wrapper">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                        <input type="text" class="search-input" placeholder="Buscar filmes, séries, livros, lugares...">
+                    </div>
+                </div>
+
+                <!-- Usuário -->
+                <button class="user-button">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Conteúdo -->
+    <main class="main">
+        <div class="container">
+            <!-- Hero Banner -->
+            <div class="hero-slider">
+                <div class="hero-slide active">
+                    <img src="../img/to_all_the_boys.jpg" alt="Imagem de Para Todos os Garotos que Já Amei" class="hero-image">
+                    <div class="hero-overlay">
+                        <div class="hero-content">
+                            <div class="reviewer">
+                                <img src="../img/user_sheila.png" alt="Imagem de Crítico do AllRated">
+                                <div>
+                                    <h3 class="reviewer-name">Aiko Zhang</h3>
+                                    <p class="reviewer-score">Avaliação: 95%</p>
+                                </div>
+                            </div>
+                            <h1 class="hero-title">Para Todos os Garotos que Já Amei</h1>
+                            <p class="hero-description">Uma história fofa e caótica sobre cartas secretas que escapam.</p>
+
+                            <button class="hero-more-btn">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-slide">
+                    <img src="../img/ultimato.jpg" alt="Imagem de Vingadores: Ultimato" class="hero-image">
+                    <div class="hero-overlay">
+                        <div class="hero-content">
+                            <div class="reviewer">
+                                <img src="../img/user.png" alt="Imagem de Crítico padrão do AllRated">
+                                <div>
+                                    <h3 class="reviewer-name">Jonas</h3>
+                                    <p class="reviewer-score">Avaliação: 100%</p>
+                                </div>
+                            </div>
+                            <h1 class="hero-title">Vingadores: Ultimato</h1>
+                            <p class="hero-description">Vingadores, avante!</p>
+
+                            <button class="hero-more-btn">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-slide">
+                    <img src="../img/matrix.jpeg" alt="Imagem de Matrix" class="hero-image">
+                    <div class="hero-overlay">
+                        <div class="hero-content">
+                            <div class="reviewer">
+                                <img src="../img/user_cesar.png" alt="Imagem de Crítico do AllRated">
+                                <div>
+                                    <h3 class="reviewer-name">César Cohen</h3>
+                                    <p class="reviewer-score">Avaliação: 91%</p>
+                                </div>
+                            </div>
+                            <h1 class="hero-title">Matrix</h1>
+                            <p class="hero-description">Uma jornada sobre acordar para um mundo que sempre esteve ali, mas que poucos conseguem enxergar.</p>
+
+                            <button class="hero-more-btn">Saiba Mais</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Filmes Destaque -->
+            <section class="section">
+                <h2 class="section-title">Filmes em destaque</h2>
+
+
+                <div class="cards-grid">
+
+
+                    <!-- CARD 1 -->
+                    <div class="series-rating-card">
+                        <img src="../img/deadpool.jpg" class="series-card-image"/>
+                        <div class="series-card-content">
+                            <h2 class="series-card-title">Deadpool & Wolverine</h2>
+
+
+                            <div class="series-card-tags">
+                                <span>Ação</span>
+                                <span>Comédia</span>
+                                <span>Super-Herói</span>
+                            </div>
+
+
+                            <div class="series-card-ratings">
+                                <div class="critic-rating"><span class="custom-icon"></span> <span>87%</span> <small>Crítica</small></div>
+                                <div class="user-rating">★★★★★ <small>Público</small></div>
+                            </div>
+
+
+                            <p class="series-card-total">1.023.441 avaliações</p>
+                        </div>
+                    </div>
+
+
+                    <!-- CARD 2 -->
+                    <div class="series-rating-card">
+                        <img src="../img/transformers.jpg" class="series-card-image"/>
+                        <div class="series-card-content">
+                            <h2 class="series-card-title">Transformers: O Despertar das Feras</h2>
+
+
+                            <div class="series-card-tags">
+                                <span>Ficção Científica</span>
+                                <span>Ação</span>
+                                <span>Aventura</span>
+                            </div>
+
+
+                            <div class="series-card-ratings">
+                                <div class="critic-rating"><span class="custom-icon"></span> <span>63%</span> <small>Crítica</small></div>
+                                <div class="user-rating">★★★★☆ <small>Público</small></div>
+                            </div>
+
+
+                            <p class="series-card-total">482.993 avaliações</p>
+                        </div>
+                    </div>
+
+
+                    <!-- CARD 3 -->
+                    <div class="series-rating-card">
+                        <img src="../img/oppenheimer.jpg" class="series-card-image"/>
+                        <div class="series-card-content">
+                            <h2 class="series-card-title">Oppenheimer</h2>
+
+
+                            <div class="series-card-tags">
+                                <span>Suspense</span>
+                                <span>Biografia</span>
+                                <span>Drama</span>
+                            </div>
+
+
+                            <div class="series-card-ratings">
+                                <div class="critic-rating"><span class="custom-icon"></span> <span>93%</span> <small>Crítica</small></div>
+                                <div class="user-rating">★★★★★ <small>Público</small></div>
+                            </div>
+
+
+                            <p class="series-card-total">2.104.772 avaliações</p>
+                        </div>
+                    </div>
+
+
+                    <!-- CARD 4 -->
+                    <div class="series-rating-card">
+                        <img src="../img/homem_aranha.jpg" class="series-card-image" />
+                        <div class="series-card-content">
+                            <h2 class="series-card-title">Homem-Aranha: Através do Aranhaverso</h2>
+
+
+                            <div class="series-card-tags">
+                                <span>Ação</span>
+                                <span>Animação</span>
+                                <span>Super-Herói</span>
+                            </div>
+
+
+                            <div class="series-card-ratings">
+                                <div class="critic-rating"><span class="custom-icon"></span> <span>96%</span> <small>Crítica</small></div>
+                                <div class="user-rating">★★★★★ <small>Público</small></div>
+                            </div>
+
+
+                            <p class="series-card-total">1.876.550 avaliações</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+             <!-- Filmes Destaque -->
+            <section class="section">
+                <h2 class="section-title">As Jóias do Terror</h2>
+
+
+                <div class="cards-grid">
+
+
+                    <!-- CARD 5 -->
+                    <div class="series-rating-card">
+                        <img src="../img/telefone_preto.jpg" class="series-card-image" />
+                        <div class="series-card-content">
+                            <h2 class="series-card-title">O Telefone Preto</h2>
+
+
+                            <div class="series-card-tags">
+                                <span>Terror</span>
+                                <span>Suspense</span>
+                                <span>Thriller</span>
+                            </div>
+
+
+                            <div class="series-card-ratings">
+                                <div class="critic-rating"><span class="custom-icon"></span> <span>82%</span> <small>Crítica</small></div>
+                                <div class="user-rating">★★★★☆ <small>Público</small></div>
+                            </div>
+
+
+                            <p class="series-card-total">514.339 avaliações</p>
+                        </div>
+                    </div>
+
+
+                    <!-- CARD 6 -->
+                    <div class="series-rating-card">
+                        <img src="../img/lake_mungo.jpg" class="series-card-image" />
+                        <div class="series-card-content">
+                            <h2 class="series-card-title">Lake Mungo</h2>
+
+
+                            <div class="series-card-tags">
+                                <span>Terror</span>
+                                <span>Mockumentary</span>
+                                <span>Mistério</span>
+                            </div>
+
+
+                            <div class="series-card-ratings">
+                                <div class="critic-rating"><span class="custom-icon"></span> <span>91%</span> <small>Crítica</small></div>
+                                <div class="user-rating">★★★★★ <small>Público</small></div>
+                            </div>
+
+
+                            <p class="series-card-total">178.552 avaliações</p>
+                        </div>
+                    </div>
+
+
+                    <!-- CARD 7 -->
+                    <div class="series-rating-card">
+                        <img src="../img/hereditario.jpg" class="series-card-image" />
+                        <div class="series-card-content">
+                            <h2 class="series-card-title">Hereditário</h2>
+
+
+                            <div class="series-card-tags">
+                                <span>Terror</span>
+                                <span>Horror Psicológico</span>
+                                <span>Drama</span>
+                            </div>
+
+
+                            <div class="series-card-ratings">
+                                <div class="critic-rating"><span class="custom-icon"></span> <span>90%</span> <small>Crítica</small></div>
+                                <div class="user-rating">★★★★★ <small>Público</small></div>
+                            </div>
+
+
+                            <p class="series-card-total">1.120.774 avaliações</p>
+                        </div>
+                    </div>
+
+
+                    <!-- CARD 8 -->
+                    <div class="series-rating-card">
+                        <img src="../img/panico.jpg" class="series-card-image" />
+                        <div class="series-card-content">
+                            <h2 class="series-card-title">Pânico</h2>
+
+
+                            <div class="series-card-tags">
+                                <span>Terror</span>
+                                <span>Slasher</span>
+                                <span>Mistério</span>
+                            </div>
+
+
+                            <div class="series-card-ratings">
+                                <div class="critic-rating"><span class="custom-icon"></span> <span>73%</span> <small>Crítica</small></div>
+                                <div class="user-rating">★★★★☆ <small>Público</small></div>
+                            </div>
+
+
+                            <p class="series-card-total">892.411 avaliações</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+    </main>
+
+
+    <script src="../scripts/script.js"></script>
+</body>
+
+</html>
